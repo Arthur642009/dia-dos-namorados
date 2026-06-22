@@ -1,0 +1,220 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:Poppins,sans-serif;
+
+    background:#fff0f3;
+}
+
+header{
+
+    height:100vh;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    background:linear-gradient(135deg,#8b0000,#c1121f);
+
+    color:white;
+
+    padding:20px;
+}
+
+header h1{
+
+    font-family:'Dancing Script',cursive;
+
+    font-size:90px;
+}
+
+header p{
+
+    font-size:25px;
+
+    margin:20px 0;
+
+    max-width:700px;
+}
+
+button{
+
+    padding:18px 35px;
+
+    border:none;
+
+    border-radius:40px;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+    background:#ff4d6d;
+
+    color:white;
+
+    transition:0.3s;
+}
+
+button:hover{
+
+    transform:scale(1.05);
+}
+
+.timeline{
+
+    padding:100px 10%;
+
+    text-align:center;
+}
+
+.timeline h2{
+
+    font-size:45px;
+
+    margin-bottom:50px;
+}
+
+.container{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:30px;
+}
+
+.card{
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:20px;
+
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+}
+
+.carta{
+
+    padding:100px;
+
+    text-align:center;
+
+    background:#ffe5e5;
+}
+
+.carta h2{
+
+    font-size:45px;
+
+    margin-bottom:30px;
+}
+
+.carta p{
+
+    font-size:22px;
+
+    max-width:700px;
+
+    margin:auto;
+}
+
+.galeria{
+
+    padding:100px 10%;
+
+    text-align:center;
+}
+
+.galeria h2{
+
+    font-size:45px;
+
+    margin-bottom:40px;
+}
+
+.fotos{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:20px;
+}
+
+.foto{
+
+    height:250px;
+
+    background:#ffccd5;
+
+    border-radius:20px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:25px;
+
+    font-weight:bold;
+}
+
+.contador{
+
+    padding:100px;
+
+    text-align:center;
+
+    background:#8b0000;
+
+    color:white;
+}
+
+.contador h1{
+
+    font-size:80px;
+}
+
+footer{
+
+    padding:30px;
+
+    text-align:center;
+
+    background:#4d0000;
+
+    color:white;
+}
+
+@media(max-width:900px){
+
+    .container{
+
+        grid-template-columns:1fr;
+    }
+
+    .fotos{
+
+        grid-template-columns:1fr;
+    }
+
+    header h1{
+
+        font-size:60px;
+    }
+
+}
